@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0b">
+    <title>House Calls Intake - Attic Light Solutions</title>
+    <meta name="description" content="A short intake for new House Calls clients. Tell us how you use your technology and where it costs you time, so your first visit starts in the right place.">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <meta property="og:title" content="House Calls Intake - Attic Light Solutions">
+    <meta property="og:description" content="A short intake for new House Calls clients. Nothing here is a test.">
+    <meta property="og:image" content="https://atticlightsolutions.com/og-image.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://atticlightsolutions.com/house-calls-intake">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261113">
+    <link rel="stylesheet" href="house-calls.css?v=20261130">
+    <link rel="canonical" href="https://atticlightsolutions.com/house-calls-intake">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo"><img src="nav-logo.png" alt="" width="36" height="36"> Attic Light Solutions</a>
+            <div class="nav-links">
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="work.html">Work</a>
+                <a href="house-calls.html" class="active">House Calls</a>
+                <a href="tel:+18022910801" class="nav-cta">Call 802-291-0801</a>
+            </div>
+            <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="mobile-menu">
+        <a href="tel:+18022910801">Call 802-291-0801</a>
+        <a href="house-calls.html">House Calls</a>
+        <a href="services.html">Attic Light for business</a>
+        <a href="contact.html">Book a call</a>
+    </div>
+
+    <main id="main" class="hc">
+        <div class="hc-sizebar" role="group" aria-label="Text size">
+            <div class="hc-wrap">
+                <span>Text size</span>
+                <button type="button" data-size="1" aria-pressed="true" aria-label="Regular text">A</button>
+                <button type="button" data-size="2" aria-pressed="false" aria-label="Large text">A</button>
+                <button type="button" data-size="3" aria-pressed="false" aria-label="Largest text">A</button>
+            </div>
+        </div>
+
+        <!-- INTRO -->
+        <section class="hc-hero hc-intake-hero">
+            <div class="hc-wrap hc-intake">
+                <div class="hc-tag">Attic Light House Calls</div>
+                <h1>Before we meet, <em>tell us about you.</em></h1>
+                <p class="hc-sub">We're client-centered, so we start by understanding exactly how you use your tech and where it costs you time. <strong style="color:#f0ece4">Nothing here is a test.</strong> Answer in your own words, skip anything you like, and we'll fill in the rest together.</p>
+            </div>
+        </section>
+
+        <!-- THE FORM -->
+        <section class="hc-section">
+            <div class="hc-wrap hc-intake">
+                <form id="intakeForm" class="hc-form" novalidate>
+
+                    <div class="hc-field">
+                        <label for="in-name">Your name <span class="hc-req">(the one thing we need)</span></label>
+                        <input type="text" id="in-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="hc-field">
+                        <label for="in-email">Email <span class="hc-req">(optional)</span></label>
+                        <input type="email" id="in-email" name="email" autocomplete="email">
+                    </div>
+                    <div class="hc-field">
+                        <label for="in-phone">Phone <span class="hc-req">(optional)</span></label>
+                        <input type="tel" id="in-phone" name="phone" autocomplete="tel">
+                    </div>
+
+                    <!-- honeypot: real people never see or fill this -->
+                    <div class="hc-hp" aria-hidden="true">
+                        <label for="in-website">Website</label>
+                        <input type="text" id="in-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">01</span>How you work, day to day</legend>
+                        <div class="hc-field hc-q" data-label="About how many hours a day are you at a computer or on your phone — and mainly doing what?">
+                            <label for="q1a">About how many hours a day are you at a computer or on your phone &mdash; and mainly doing what?</label>
+                            <textarea id="q1a" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Which devices do you carry or use (laptop, phone, tablet, smart speaker, watch)?">
+                            <label for="q1b">Which devices do you carry or use (laptop, phone, tablet, smart speaker, watch)?</label>
+                            <textarea id="q1b" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Of those, which is your favorite, and which is the most annoying?">
+                            <label for="q1c">Of those, which is your <strong>favorite</strong>, and which is the most <strong>annoying</strong>?</label>
+                            <textarea id="q1c" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Where does your time quietly get eaten — phone calls, scheduling, chasing vendors, email, something else?">
+                            <label for="q1d">Where does your time quietly get eaten &mdash; phone calls, scheduling, chasing vendors, email, something else?</label>
+                            <textarea id="q1d" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">02</span>How you like to learn</legend>
+                        <div class="hc-field hc-q" data-label="When you're learning something new on a device, what sticks best?">
+                            <div class="hc-field-label" id="q2a-label">When you're learning something new on a device, what sticks best?</div>
+                            <div class="hc-radios" role="radiogroup" aria-labelledby="q2a-label">
+                                <label><input type="radio" name="learning-style" value="Reading"> Reading it</label>
+                                <label><input type="radio" name="learning-style" value="Being told"> Being told</label>
+                                <label><input type="radio" name="learning-style" value="Being shown"> Being shown</label>
+                                <label><input type="radio" name="learning-style" value="Doing it with correction"> Doing it myself, with correction</label>
+                            </div>
+                        </div>
+                        <div class="hc-field hc-q" data-label="How organized are you about your digital life (files, photos, passwords) — more 'everything in its place' or 'it's in there somewhere'?">
+                            <label for="q2b">How organized are you about your digital life (files, photos, passwords) &mdash; more &ldquo;everything in its place&rdquo; or &ldquo;it's in there somewhere&rdquo;?</label>
+                            <textarea id="q2b" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">03</span>Your setup (the inventory)</legend>
+                        <div class="hc-field hc-q" data-label="Computer(s) and roughly how old / what operating system?">
+                            <label for="q3a">Computer(s) and roughly how old / what operating system?</label>
+                            <textarea id="q3a" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Phone: make, model, and carrier?">
+                            <label for="q3b">Phone: make, model, and carrier?</label>
+                            <textarea id="q3b" rows="2"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Tablet, if any?">
+                            <label for="q3c">Tablet, if any?</label>
+                            <textarea id="q3c" rows="2"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Which web browser do you use most?">
+                            <label for="q3d">Which <strong>web browser</strong> do you use most?</label>
+                            <textarea id="q3d" rows="2"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Your most-used software (e.g., Quicken, Word, Excel, email, photos)?">
+                            <label for="q3e">Your most-used software (e.g., Quicken, Word, Excel, email, photos)?</label>
+                            <textarea id="q3e" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Where do your passwords live — your head, a notebook, the browser, 1Password or another manager?">
+                            <label for="q3f">Where do your <strong>passwords</strong> live &mdash; your head, a notebook, the browser, 1Password or another manager?</label>
+                            <textarea id="q3f" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">04</span>Communication &amp; safety</legend>
+                        <div class="hc-field hc-q" data-label="Which channels do you actually use — email, text, WhatsApp, phone, social?">
+                            <label for="q4a">Which channels do you actually use &mdash; email, text, WhatsApp, phone, social?</label>
+                            <textarea id="q4a" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Is email overwhelming? Roughly how many unread sit in there?">
+                            <label for="q4b">Is email overwhelming? Roughly how many unread sit in there?</label>
+                            <textarea id="q4b" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="How confident are you at spotting spam or phishing?">
+                            <label for="q4c">How confident are you at spotting spam or phishing?</label>
+                            <select id="q4c">
+                                <option value="" selected>Choose one&hellip;</option>
+                                <option value="Very">Very confident</option>
+                                <option value="Somewhat">Somewhat confident</option>
+                                <option value="Not very">Not very confident</option>
+                                <option value="Not sure">Honestly, not sure</option>
+                            </select>
+                        </div>
+                        <div class="hc-field hc-q" data-label="What do you already know about your own security — backups, two-factor, keeping things updated?">
+                            <label for="q4d">What do you already know about your own security &mdash; backups, two-factor, keeping things updated?</label>
+                            <textarea id="q4d" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">05</span>AI &amp; what you wish you knew</legend>
+                        <div class="hc-field hc-q" data-label="What software or tools do you wish you understood better?">
+                            <label for="q5a">What software or tools do you <em>wish</em> you understood better?</label>
+                            <textarea id="q5a" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Have you tried any AI (ChatGPT, Claude)? How did it go?">
+                            <label for="q5b">Have you tried any AI (ChatGPT, Claude)? How did it go?</label>
+                            <textarea id="q5b" rows="3"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Anything you've heard about that you're curious — or nervous — about?">
+                            <label for="q5c">Anything you've heard about that you're curious &mdash; or nervous &mdash; about?</label>
+                            <textarea id="q5c" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">06</span>Priorities</legend>
+                        <div class="hc-field hc-q" data-label="If we could fix or simplify three things first, what would they be?">
+                            <label for="q6a">If we could fix or simplify <strong>three things first</strong>, what would they be?</label>
+                            <textarea id="q6a" rows="4"></textarea>
+                        </div>
+                        <div class="hc-field hc-q" data-label="What's the one thing that, if it just worked, would make your week noticeably better?">
+                            <label for="q6b">What's the one thing that, if it just worked, would make your week noticeably better?</label>
+                            <textarea id="q6b" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="hc-fn">07</span>How we'll work together</legend>
+                        <div class="hc-field hc-q" data-label="Preferred format: in person, screenshare, or phone?">
+                            <div class="hc-field-label" id="q7a-label">Preferred format?</div>
+                            <div class="hc-radios" role="radiogroup" aria-labelledby="q7a-label">
+                                <label><input type="radio" name="session-format" value="In person"> In person</label>
+                                <label><input type="radio" name="session-format" value="Screenshare"> Screenshare</label>
+                                <label><input type="radio" name="session-format" value="Phone"> Phone</label>
+                            </div>
+                        </div>
+                        <div class="hc-field hc-q" data-label="Best days/times, and what cadence feels right?">
+                            <label for="q7b">Best days/times, and what cadence feels right? <span class="hc-req">(The House Calls rhythm: about three 45-minute sessions a month, plus short 10&ndash;15 minute just-in-time calls when something comes up.)</span></label>
+                            <textarea id="q7b" rows="3"></textarea>
+                        </div>
+                        <p class="hc-scope">One note before we start: some things are <strong>repair-shop</strong> work (a broken device, a vendor or account problem) and some are <strong>training</strong> (learning to use what you have). House Calls is the training side &mdash; we'll tell you plainly when something's really one for the repair shop.</p>
+                    </fieldset>
+
+                    <div class="hc-actions">
+                        <button type="submit" id="intakeSubmit" class="hc-btn hc-btn-ink">Send it to Brooks</button>
+                    </div>
+                    <p class="hc-form-status" id="intakeStatus" role="status" aria-live="polite"></p>
+                </form>
+
+                <div id="intakeThanks" class="hc-thanks" hidden>
+                    <div class="hc-kicker">Received</div>
+                    <h2>Thanks &mdash; <em>Brooks will be in touch.</em></h2>
+                    <p class="hc-lead">We read every word before your first session, so we can start where it helps most. If anything else comes to mind, call or text <a href="tel:+18022910801">802-291-0801</a> any time.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">Attic Light Solutions<p class="footer-tagline">Productized AI installations that scale your capacity.</p></div>
+            <div class="footer-links"><a href="services.html">Services</a><a href="about.html">About</a><a href="work.html">Work</a><a href="contact.html">Contact</a><a href="checklist.html">AI Checklist</a><a href="house-calls.html">House Calls</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+            <div class="footer-copy">&copy; 2026 Attic Light Solutions. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script>
+    // Text size control. Remembers the choice on this device when it can.
+    (function () {
+        var main = document.getElementById('main');
+        var buttons = document.querySelectorAll('.hc-sizebar button');
+        function apply(size) {
+            main.classList.remove('hc-size-2', 'hc-size-3');
+            if (size === '2' || size === '3') main.classList.add('hc-size-' + size);
+            buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-size') === size ? 'true' : 'false'); });
+        }
+        var saved = '1';
+        try { saved = localStorage.getItem('hc-text-size') || '1'; } catch (e) {}
+        apply(saved);
+        buttons.forEach(function (b) {
+            b.addEventListener('click', function () {
+                var s = b.getAttribute('data-size');
+                apply(s);
+                try { localStorage.setItem('hc-text-size', s); } catch (e) {}
+            });
+        });
+    })();
+    </script>
+    <script>
+    // Intake form: gather answers keyed by question, send to the hub.
+    (function () {
+        var form = document.getElementById('intakeForm');
+        if (!form) return;
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var status = document.getElementById('intakeStatus');
+            var btn = document.getElementById('intakeSubmit');
+            var nameField = document.getElementById('in-name');
+
+            if (!nameField.value.trim()) {
+                status.textContent = 'Just your name up top, and we can take it from there.';
+                nameField.focus();
+                return;
+            }
+
+            var answers = {};
+            form.querySelectorAll('.hc-q').forEach(function (q) {
+                var label = q.getAttribute('data-label');
+                var field = q.querySelector('textarea, select');
+                if (field) {
+                    if (field.value.trim()) answers[label] = field.value.trim();
+                    return;
+                }
+                var checked = q.querySelector('input[type="radio"]:checked');
+                if (checked) answers[label] = checked.value;
+            });
+
+            var payload = {
+                name: nameField.value.trim(),
+                email: document.getElementById('in-email').value.trim(),
+                phone: document.getElementById('in-phone').value.trim(),
+                answers: answers,
+                website: document.getElementById('in-website').value
+            };
+
+            btn.disabled = true;
+            btn.textContent = 'Sending…';
+            status.textContent = '';
+
+            fetch('https://the-attic-kappa.vercel.app/api/house-calls/intake', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            })
+            .then(function (response) {
+                if (response.ok) {
+                    form.hidden = true;
+                    var thanks = document.getElementById('intakeThanks');
+                    thanks.hidden = false;
+                    thanks.scrollIntoView();
+                } else {
+                    throw new Error('bad status');
+                }
+            })
+            .catch(function () {
+                status.textContent = 'Hmm, something went wrong on our end. Email brooks@atticlightsolutions.com and we’ll take it from there.';
+                btn.disabled = false;
+                btn.textContent = 'Send it to Brooks';
+            });
+        });
+    })();
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>

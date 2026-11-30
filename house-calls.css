@@ -206,6 +206,34 @@
 .hc-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; }
 .hc-duo h2 { font-size: clamp(1.8em, 3.2vw, 2.3em); }
 
+/* ===== INTAKE FORM =====
+   house-calls-intake.html. Same paper theme; one readable column. */
+.hc-intake { max-width: 780px; }
+.hc-intake-hero { padding: 3.6rem 0 4rem; }
+.hc-intake-hero .hc-wrap { display: block; }
+.hc-form fieldset { border: 0; margin-top: 3rem; padding: 0; }
+.hc-form legend { font-family: var(--serif); font-size: 1.7em; color: var(--hc-ink); line-height: 1.15; width: 100%; border-top: 2px solid var(--hc-ink); padding-top: 1.1rem; display: flex; align-items: baseline; gap: 0.7rem; }
+.hc-form .hc-fn { font-family: var(--sans); font-size: 0.5em; font-weight: 700; letter-spacing: 0.08em; color: var(--hc-gold-deep); flex: none; }
+.hc-field { margin-top: 1.5rem; }
+.hc-field > label, .hc-field-label { display: block; font-weight: 600; color: var(--hc-ink); margin-bottom: 0.5rem; line-height: 1.4; max-width: 68ch; }
+.hc-field .hc-req { font-weight: 400; color: var(--hc-dim); font-size: 0.88em; }
+.hc-field input[type="text"], .hc-field input[type="email"], .hc-field input[type="tel"],
+.hc-field textarea, .hc-field select {
+    width: 100%; font: inherit; color: var(--hc-body);
+    background: var(--hc-panel); border: 1.5px solid var(--hc-rule); border-radius: 10px;
+    padding: 0.65em 0.8em; min-height: 48px;
+}
+.hc-field textarea { resize: vertical; }
+.hc-field select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--hc-gold-deep) 50%), linear-gradient(135deg, var(--hc-gold-deep) 50%, transparent 50%); background-position: calc(100% - 1.3em) 50%, calc(100% - 0.9em) 50%; background-size: 0.4em 0.4em; background-repeat: no-repeat; padding-right: 2.6em; cursor: pointer; }
+.hc-radios label { display: flex; align-items: center; gap: 0.7em; min-height: 48px; padding: 0.2em 0; font-weight: 400; cursor: pointer; }
+.hc-radios input[type="radio"] { width: 1.35em; height: 1.35em; accent-color: var(--hc-gold-deep); flex: none; cursor: pointer; }
+.hc-scope { margin-top: 1.6rem; border-left: 4px solid var(--hc-gold); padding-left: 1.1rem; font-size: 0.95em; }
+.hc-form .hc-actions { margin-top: 2.6rem; }
+.hc-form button[disabled] { opacity: 0.6; cursor: wait; }
+.hc-form-status { margin-top: 1rem; font-weight: 600; color: var(--hc-gold-deep); min-height: 1.5em; }
+.hc-thanks { padding-top: 1rem; }
+.hc-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
 @media (max-width: 900px) {
     .hc-rows { grid-template-columns: 1fr; }
     .hc-plans.hc-plans-4, .hc-promises.hc-promises-4 { grid-template-columns: 1fr 1fr; }
